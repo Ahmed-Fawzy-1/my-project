@@ -1,0 +1,49 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 5%;
+  background: white;
+  top: 0;
+  z-index: 1000;
+}
+.logo {
+  font-family: "Righteous", cursive;
+  font-size: 2rem;
+}
+.logo span {
+  color: var(--primary);
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+.nav-links a {
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: 500;
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 5% 5%;
+  gap: 2rem;
+  min-height: 80vh;
+}
+.hero-content h1 {
+  font-size: 4.5rem;
+  line-height: 1.1;
+  margin-bottom: 2rem;
+}
+.highlight {
+  color: var(--primary);
+}
+.hero-image img {
+  width: 100%;
+  border-radius: 30px;
+}
